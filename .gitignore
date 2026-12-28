@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Django static & media (если появятся при сборке)
+staticfiles/
+media/
+
+# Local env / secrets (на будущее, когда вынесешь ключи)
+.env
+.env.*
+local_settings.py
+
+# Visual Studio / VS Code / PyCharm
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosps
+*.sln.docstates
+.vs/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+<ul>
+    {% for item in ad %}
+
+    <li>
+        <a href="{% url 'ads:detail' item.id %}">
+            {{item.title}}
+        </a>
+        {{item.price}} руб.
+    </li>
+    {% endfor %}
+</ul>

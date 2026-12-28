@@ -1,0 +1,8 @@
+<ul>
+    {% for item in question %}
+    
+    <li>
+        <a href="{% url 'polls:detail' item.id %}">{{ item.question_text }}</a> — {{ item.choice_count }}
+            </li>
+        {% endfor %}
+</ul>
